@@ -1,7 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-# This script does some back of the envolope calculations for black body radiation, to get a sense of the scale of the photon fluxes at different temperatures and wavelengths.
+# This script does some back of the envelope calculations for black body radiation, to get a sense of the scale of the photon fluxes at different temperatures and wavelengths.
 
 # Physical constants (SI units)
 h = 6.62607015e-34      # Planck constant (J s)
